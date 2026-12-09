@@ -1,2 +1,9 @@
-# mysql-office-expenses-labs
-MySQL database design, access control, analytical SQL queries, 3NF normalization, and cloud hosting deployment for an office expenses system
+Репозиторій зі звітами та SQL-рішеннями
+
+## Що всередині
+* **ЛР № 2:** проєктування реляційної схеми БД, EER-діаграма, DDL/DML-скрипти та розмежування прав доступу (`GRANT` / `SHOW GRANTS`)
+* **ЛР № 3:** вибірки, псевдоніми, `CONCAT`, різні види з'єднань (`INNER`, `LEFT`, `RIGHT`, `CROSS`, `SELF JOIN`, `UNION`) та фільтрація
+* **ЛР № 4:** агрегатні функції (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`), `GROUP BY`, `HAVING`, `DISTINCT`, `LIMIT`
+* **ЛР № 5:** керування потоками даних (`CASE`, `IF`, `COALESCE`, `IFNULL`, `NULLIF`) та оновлення даних (`UPDATE`)
+* **ЛР № 6:** операції реляційної алгебри (`UNION`, перетин, різниця, декартовий добуток) та перевірка відповідності 3НФ
+* **ЛР № 7:** експорт дампу `.sql` у MySQL Workbench, створення бази на хмарному хостингу та імпорт даних
